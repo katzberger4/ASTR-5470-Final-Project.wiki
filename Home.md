@@ -1,1 +1,1 @@
-N-body Integrator for Stellar Stream Formation
+# N-body Integrator for Stellar Stream Formation
