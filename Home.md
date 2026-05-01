@@ -1,1 +1,1 @@
-Welcome to the ASTR-5470-Final-Project wiki!
+N-body Integrator for Stellar Stream Formation
