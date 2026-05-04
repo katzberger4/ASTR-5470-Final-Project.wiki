@@ -1,7 +1,6 @@
 ## External Potentials
 
-The simulation includes analytic gravitational potentials for the Milky Way, LMC, and dwarf galaxy.
-Miyamoto–Nagai Disk (Miyamoto & Nagai 1975):
+The simulation includes analytic gravitational potentials for the Milky Way, LMC, and dwarf galaxy. These assume a Miyamoto–Nagai Disk (Miyamoto & Nagai 1975):
 
 <p align="center">
 <img src="https://latex.codecogs.com/svg.image?\Phi(R,z)=-\frac{GM}{\sqrt{R2+(a+\sqrt{z2+b2})2}},">
