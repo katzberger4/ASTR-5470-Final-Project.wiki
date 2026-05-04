@@ -5,17 +5,11 @@ Over the lifetimes of dwarf galaxy satellites of the Milky Way, tidal disruption
 This N-body integrator uses the settings from Yang et al. (2026) to track the motion of stars during the tidal disruption of dwarf galaxies with different morphologies.
 
 The simulation framework:
-
-    loads particles
-
-    computes accelerations
-
-    advances the system with a leapfrog integrator
-
-    applies external potentials
-
-    saves snapshots
-
-    tracks energy, momentum, and center-of-mass motion
+- loads particles
+- computes accelerations
+- advances the system with a leapfrog integrator
+- applies external potentials
+- saves snapshots
+- tracks energy, momentum, and center-of-mass motion
 
 Continue to [[Equations and Integrator]].
